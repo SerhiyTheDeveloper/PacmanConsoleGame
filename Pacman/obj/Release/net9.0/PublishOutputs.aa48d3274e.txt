@@ -1,0 +1,9 @@
+D:\project\Pacman\Pacman\bin\Release\net9.0\publish\Map1.txt
+D:\project\Pacman\Pacman\bin\Release\net9.0\publish\Map2.txt
+D:\project\Pacman\Pacman\bin\Release\net9.0\publish\Map3.txt
+D:\project\Pacman\Pacman\bin\Release\net9.0\publish\Map4.txt
+D:\project\Pacman\Pacman\bin\Release\net9.0\publish\Pacman.exe
+D:\project\Pacman\Pacman\bin\Release\net9.0\publish\Pacman.dll
+D:\project\Pacman\Pacman\bin\Release\net9.0\publish\Pacman.deps.json
+D:\project\Pacman\Pacman\bin\Release\net9.0\publish\Pacman.runtimeconfig.json
+D:\project\Pacman\Pacman\bin\Release\net9.0\publish\Pacman.pdb
